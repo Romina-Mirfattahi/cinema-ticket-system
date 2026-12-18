@@ -1,0 +1,490 @@
+{
+  "checked_on": "2026-12-11",
+  "release_date_policy": "Original commercial theatrical release in a production country; festivals and premieres excluded where a commercial date is available.",
+  "movies": [
+    {
+      "id": 1,
+      "expected_title": "The Matrix",
+      "source": "https://en.wikipedia.org/wiki/The_Matrix",
+      "runtime": 136,
+      "fields": {
+        "director": "لانا واچوفسکی، لیلی واچوفسکی",
+        "cast": "کیانو ریوز، لارنس فیشبرن، کری‌ان ماس، هوگو ویوینگ، جو پانتولیانو",
+        "country": "آمریکا، استرالیا",
+        "language": "انگلیسی",
+        "release_date": "1999-03-31",
+        "genre": "اکشن، علمی‌تخیلی",
+        "description": "یک برنامه‌نویس به نام نئو کشف می‌کند که دنیای آشنایش شبیه‌سازی ماشین‌هاست. او همراه مورفیوس و ترینیتی به مقاومت انسان‌ها می‌پیوندد.",
+        "age_rating": "16",
+        "trailer_url": "https://www.youtube.com/watch?v=vKQi3bBA1y8"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/Matrix_(Film)",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 2,
+      "expected_title": "Oldboy",
+      "source": "https://en.wikipedia.org/wiki/Oldboy_(2003_film)",
+      "runtime": 120,
+      "fields": {
+        "director": "پارک چان‌ووک",
+        "cast": "چوی مین‌سیک، یو جی‌ته، کانگ هه‌جونگ",
+        "country": "کره جنوبی",
+        "language": "کره‌ای",
+        "release_date": "2003-11-21",
+        "genre": "اکشن، معمایی، هیجان‌انگیز",
+        "description": "اوه دائه‌سو پس از پانزده سال اسارت بی‌دلیل، ناگهان آزاد می‌شود. جست‌وجوی او برای یافتن زندانبانش به معمایی شخصی و انتقام‌جویانه می‌رسد.",
+        "age_rating": "16"
+      },
+      "age_source": "https://www.fsk.de/detail/?detailid=63942c55c8a72800161f3780&stype=single",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 3,
+      "expected_title": "Die Hard",
+      "source": "https://en.wikipedia.org/wiki/Die_Hard",
+      "runtime": 132,
+      "fields": {
+        "director": "جان مک‌تیرنان",
+        "cast": "بروس ویلیس، آلن ریکمن، بانی بدیلیا، الکساندر گودونوف",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "1988-07-15",
+        "genre": "اکشن، هیجان‌انگیز",
+        "description": "جان مک‌کلین برای دیدار همسرش به لس‌آنجلس می‌رود. وقتی گروهی مسلح مهمانی یک آسمان‌خراش را به گروگان می‌گیرند، او برای نجات گروگان‌ها وارد عمل می‌شود.",
+        "age_rating": "16"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/Stirb_langsam",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 4,
+      "expected_title": "Mad Max: Fury Road",
+      "source": "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+      "runtime": 120,
+      "fields": {
+        "director": "جرج میلر",
+        "cast": "تام هاردی، شارلیز ترون، نیکلاس هولت، هیو کیزبرن",
+        "country": "استرالیا، آمریکا",
+        "language": "انگلیسی",
+        "release_date": "2015-05-14",
+        "genre": "اکشن، ماجراجویی، علمی‌تخیلی",
+        "trailer_url": "https://www.youtube.com/watch?v=hEJnMQG9ev8",
+        "description": "در سرزمینی ویران که آب و سوخت کمیاب‌اند، مکس به فیوریوسا و گروهی از زنان فراری می‌پیوندد. آن‌ها برای رهایی از سلطه ایمورتان جو از بیابان عبور می‌کنند.",
+        "age_rating": "16"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 5,
+      "expected_title": "Being John Malkovich",
+      "source": "https://en.wikipedia.org/wiki/Being_John_Malkovich",
+      "runtime": 113,
+      "fields": {
+        "director": "اسپایک جونز",
+        "cast": "جان کیوسک، کامرون دیاز، کاترین کینر، جان مالکوویچ",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "1999-10-29",
+        "genre": "کمدی، درام، فانتزی",
+        "description": "یک عروسک‌گردان در محل کارش گذرگاهی به ذهن جان مالکوویچ پیدا می‌کند. استفاده تجاری از این کشف، روابط او و اطرافیانش را به شکلی عجیب دگرگون می‌کند.",
+        "age_rating": "12"
+      },
+      "images": [
+        {
+          "path": "movie_gallery/researched/being-john-malkovich-keyart.jpg",
+          "caption": "Official key art - Universal Pictures",
+          "source": "https://www.universalpicturesathome.com/movies/being-john-malkovich",
+          "asset": "https://images.contentstack.io/v3/assets/blt13adb7e2033fcee5/blt15d2590b1561c3e3/6918f4f95a88827513b0e510/BeingJohnMalkovich_keyart_desktop_2000x3000.jpg?width=2560"
+        }
+      ],
+      "age_source": "https://de.wikipedia.org/wiki/Being_John_Malkovich",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 6,
+      "expected_title": "Kill Bill: Vol. 1",
+      "source": "https://en.wikipedia.org/wiki/Kill_Bill:_Volume_1",
+      "runtime": 110,
+      "fields": {
+        "director": "کوئنتین تارانتینو",
+        "cast": "اوما تورمن، لوسی لیو، ویویکا ای. فاکس، داریل هانا، دیوید کارادین",
+        "country": "آمریکا",
+        "language": "انگلیسی، ژاپنی",
+        "release_date": "2003-10-10",
+        "genre": "اکشن، جنایی، هیجان‌انگیز",
+        "description": "زنی معروف به عروس، پس از زنده ماندن از سوءقصد همکاران سابقش، برای انتقام راهی سفر می‌شود. نخستین بخش مأموریت او به رویارویی با قاتلان در ژاپن می‌انجامد.",
+        "age_rating": "18"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/Kill_Bill_%E2%80%93_Volume_1",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 7,
+      "expected_title": "Terminator 2: Judgement Day",
+      "source": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day",
+      "runtime": 137,
+      "fields": {
+        "director": "جیمز کامرون",
+        "cast": "آرنولد شوارتزنگر، لیندا همیلتون، رابرت پاتریک، ادوارد فرلانگ",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "1991-07-03",
+        "genre": "اکشن، علمی‌تخیلی",
+        "description": "اسکای‌نت یک ربات پیشرفته را به گذشته می‌فرستد تا جان کانر نوجوان را بکشد. سارا کانر و یک ترمیناتور بازبرنامه‌ریزی‌شده برای محافظت از او تلاش می‌کنند.",
+        "age_rating": "16"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/Terminator_2_%E2%80%93_Tag_der_Abrechnung",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 8,
+      "expected_title": "Skyfall",
+      "source": "https://en.wikipedia.org/wiki/Skyfall",
+      "runtime": 143,
+      "fields": {
+        "director": "سم مندس",
+        "cast": "دنیل کریگ، خاویر باردم، جودی دنچ، رالف فاینس، نائومی هریس",
+        "country": "بریتانیا، آمریکا",
+        "language": "انگلیسی",
+        "release_date": "2012-10-26",
+        "genre": "اکشن، جاسوسی، هیجان‌انگیز",
+        "trailer_url": "https://www.youtube.com/watch?v=qSdsimsodZs",
+        "description": "پس از حمله به سرویس اطلاعاتی بریتانیا، جیمز باند به مأموریت بازمی‌گردد. او با دشمنی روبه‌رو می‌شود که گذشته‌اش با ام گره خورده است.",
+        "age_rating": "12"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/James_Bond_007:_Skyfall",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 9,
+      "expected_title": "Psycho",
+      "source": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
+      "runtime": 109,
+      "fields": {
+        "director": "آلفرد هیچکاک",
+        "cast": "آنتونی پرکینز، جنت لی، ورا مایلز، جان گوین، مارتین بالسام",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "1960-06-16",
+        "genre": "ترسناک، معمایی، هیجان‌انگیز",
+        "description": "ماریون کرین پس از سرقت پول در متلی دورافتاده توقف می‌کند. آشنایی او با نورمن بیتس، صاحب آرام متل، آغاز زنجیره‌ای از وقایع هولناک است.",
+        "age_rating": "12"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/Psycho_(1960)",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 10,
+      "expected_title": "The Shining",
+      "source": "https://en.wikipedia.org/wiki/The_Shining_(film)",
+      "runtime": 146,
+      "runtime_note": "146-minute premiere version; other documented cuts are 144 and 119 minutes. Existing edition retained.",
+      "fields": {
+        "director": "استنلی کوبریک",
+        "cast": "جک نیکلسون، شلی دووال، دنی لوید، اسکاتمن کراترز",
+        "country": "بریتانیا، آمریکا",
+        "language": "انگلیسی",
+        "release_date": "1980-05-23",
+        "genre": "ترسناک، درام",
+        "description": "جک تورنس همراه خانواده‌اش نگهبانی زمستانی هتل اورلوک را می‌پذیرد. انزوا، نیروهای مرموز هتل و توانایی غیرعادی پسرش، آرامش خانواده را از بین می‌برند.",
+        "age_rating": "16"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/Shining_(1980)",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 11,
+      "expected_title": "The Exorcist",
+      "source": "https://en.wikipedia.org/wiki/The_Exorcist",
+      "runtime": 122,
+      "fields": {
+        "director": "ویلیام فریدکین",
+        "cast": "الن برستین، لیندا بلر، مکس فون سیدو، جیسون میلر",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "1973-12-26",
+        "genre": "ترسناک، فراطبیعی",
+        "description": "رفتار و وضعیت جسمی دختر نوجوانی به شکلی نگران‌کننده تغییر می‌کند. مادرش، پس از بی‌نتیجه ماندن درمان‌ها، از دو کشیش برای کمک به او یاری می‌گیرد.",
+        "age_rating": "16"
+      },
+      "age_source": "https://www.filmstarts.de/kritiken/27765.html",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 12,
+      "expected_title": "Rosemary’s Baby",
+      "source": "https://en.wikipedia.org/wiki/Rosemary%27s_Baby_(film)",
+      "runtime": 137,
+      "fields": {
+        "director": "رومن پولانسکی",
+        "cast": "میا فارو، جان کاساوتیس، روث گوردون، سیدنی بلکمر",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "1968-06-12",
+        "genre": "ترسناک، درام، معمایی",
+        "description": "رزماری و همسرش به آپارتمانی در منهتن نقل مکان می‌کنند. پس از باردار شدن، رزماری به همسایه‌های صمیمی و نیت آن‌ها درباره فرزندش مشکوک می‌شود.",
+        "age_rating": "16"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/Rosemaries_Baby",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 13,
+      "expected_title": "John Wick: Chapter 2",
+      "source": "https://en.wikipedia.org/wiki/John_Wick:_Chapter_2",
+      "runtime": 122,
+      "fields": {
+        "director": "چاد استاهلسکی",
+        "cast": "کیانو ریوز، ریکاردو اسکامارچو، کامن، لارنس فیشبرن، ایان مک‌شین",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "2017-02-10",
+        "genre": "اکشن، جنایی، هیجان‌انگیز",
+        "trailer_url": "https://www.youtube.com/watch?v=ChpLV9AMqm4",
+        "description": "یک پیمان قدیمی جان ویک را دوباره به دنیای آدم‌کش‌ها بازمی‌گرداند. مأموریتی در رم او را در برابر شبکه‌ای از قاتلان حرفه‌ای قرار می‌دهد.",
+        "age_rating": "18"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/John_Wick:_Kapitel_2",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 16,
+      "expected_title": "Oppenheimer",
+      "source": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+      "runtime": 180,
+      "fields": {
+        "director": "کریستوفر نولان",
+        "cast": "کیلین مورفی، امیلی بلانت، مت دیمون، رابرت داونی جونیور، فلورنس پیو",
+        "country": "آمریکا، بریتانیا",
+        "language": "انگلیسی",
+        "release_date": "2023-07-21",
+        "genre": "درام، تاریخی، زندگی‌نامه‌ای",
+        "trailer_url": "https://www.youtube.com/watch?v=bK6ldnjE3Y0",
+        "description": "زندگی جی. رابرت اوپنهایمر، از فعالیت علمی تا رهبری پروژه منهتن و ساخت بمب اتم، روایت می‌شود. فیلم همچنین پیامدهای سیاسی و اخلاقی کار او را دنبال می‌کند.",
+        "age_rating": "12"
+      },
+      "images": [
+        {
+          "path": "movie_gallery/researched/oppenheimer-keyart.jpg",
+          "caption": "Official key art - Universal Pictures",
+          "source": "https://www.universalpicturesathome.com/movies/oppenheimer",
+          "asset": "https://images.contentstack.io/v3/assets/blt13adb7e2033fcee5/blt0863858a5d56a266/692d379a5dcec68d159de226/Oppenheimer_keyart_mobile_3840x2160.jpg?width=2560"
+        },
+        {
+          "path": "movie_gallery/researched/oppenheimer-feature.jpg",
+          "caption": "Cillian Murphy interview - Universal Pictures bonus features",
+          "source": "https://www.universalpicturesathome.com/movies/oppenheimer",
+          "asset": "https://images.contentstack.io/v3/assets/blt13adb7e2033fcee5/blt378d558718796578/6a873a358c2944d851b8c521/kVwn1MEII1KLYpvo4k6xwmzwzE6mdUHW.jpg?width=2560"
+        }
+      ],
+      "age_source": "https://www.fsk.de/detail/?detailid=64ddbfa2684c6d00154aedfc&stype=single",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 17,
+      "expected_title": "Operation Fortune :Ruse de guerre",
+      "source": "https://en.wikipedia.org/wiki/Operation_Fortune:_Ruse_de_Guerre",
+      "runtime": 114,
+      "fields": {
+        "director": "گای ریچی",
+        "cast": "جیسون استاتهام، آبری پلازا، جاش هارتنت، کری الویس، هیو گرانت",
+        "country": "آمریکا، بریتانیا",
+        "language": "انگلیسی",
+        "release_date": "2023-03-03",
+        "genre": "اکشن، کمدی، جاسوسی",
+        "description": "اورسن فورچون و تیمش باید یک فناوری سرقت‌شده را پیش از فروش به خریداران خطرناک بازیابی کنند. آن‌ها برای نزدیک شدن به دلال اسلحه از یک ستاره سینما کمک می‌گیرند.",
+        "trailer_url": "https://www.youtube.com/watch?v=WdZ-BWWQcWQ",
+        "age_rating": "16"
+      },
+      "age_source": "https://www.leoninedistribution.com/filme/6983f739940425d1588deaba/operation-fortune",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 18,
+      "expected_title": "Borat",
+      "source": "https://en.wikipedia.org/wiki/Borat",
+      "runtime": 84,
+      "fields": {
+        "director": "لری چارلز",
+        "cast": "ساشا بارون کوهن، کن داویتیان",
+        "country": "آمریکا، بریتانیا",
+        "language": "انگلیسی",
+        "release_date": "2006-11-02",
+        "genre": "کمدی، مستندنما",
+        "description": "بورات، خبرنگاری خیالی از قزاقستان، برای ساخت مستندی درباره فرهنگ آمریکا سفر می‌کند. برخوردهای نامتعارف او با مردم، پیش‌داوری‌ها و تناقض‌های اجتماعی را به طنز می‌کشد.",
+        "age_rating": "12"
+      },
+      "age_source": "https://www.filmdienst.de/film/details/527697/borat",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 19,
+      "expected_title": "The Mask",
+      "source": "https://en.wikipedia.org/wiki/The_Mask_(1994_film)",
+      "runtime": 101,
+      "fields": {
+        "director": "چاک راسل",
+        "cast": "جیم کری، کامرون دیاز، پیتر گرین، پیتر ریگرت",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "1994-07-29",
+        "genre": "کمدی، فانتزی، اکشن",
+        "description": "استنلی ایپکیس، کارمند خجالتی بانک، ماسکی جادویی پیدا می‌کند. ماسک او را به شخصیتی سبزرنگ با توانایی‌های کارتونی تبدیل می‌کند و پایش را به ماجرایی جنایی می‌کشاند.",
+        "age_rating": "12"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/Die_Maske_(1994)",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 20,
+      "expected_title": "Good Morning, Vietnam",
+      "source": "https://en.wikipedia.org/wiki/Good_Morning,_Vietnam",
+      "runtime": 121,
+      "fields": {
+        "director": "بری لوینسون",
+        "cast": "رابین ویلیامز، فارست ویتاکر، برونو کیربی، جی. تی. والش",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "1987-12-23",
+        "genre": "کمدی، درام، جنگی",
+        "description": "آدرین کرونائر در سال ۱۹۶۵ مجری رادیوی نیروهای آمریکایی در سایگون می‌شود. شوخی‌ها و موسیقی انتخابی او سربازان را جذب می‌کند، اما فرماندهانش را به خشم می‌آورد.",
+        "age_rating": "12"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/Good_Morning,_Vietnam",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 21,
+      "expected_title": "The Revenant",
+      "source": "https://en.wikipedia.org/wiki/The_Revenant_(2015_film)",
+      "runtime": 156,
+      "fields": {
+        "director": "الخاندرو گونسالس اینیاریتو",
+        "cast": "لئوناردو دی‌کاپریو، تام هاردی، دامنل گلیسون، ویل پولتر",
+        "country": "آمریکا",
+        "language": "انگلیسی، آریکارا، پاونی، فرانسوی",
+        "release_date": "2015-12-25",
+        "genre": "درام، ماجراجویی، وسترن",
+        "description": "هیو گلس، راهنمای شکارچیان، پس از حمله خرس به‌شدت زخمی و رها می‌شود. او برای زنده ماندن در طبیعت سخت و رسیدن به مردی که به او خیانت کرده می‌جنگد.",
+        "trailer_url": "https://www.youtube.com/watch?v=LoebZZ8K5N0",
+        "age_rating": "16"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/The_Revenant_%E2%80%93_Der_R%C3%BCckkehrer",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 22,
+      "expected_title": "Joker‎",
+      "source": "https://en.wikipedia.org/wiki/Joker_(2019_film)",
+      "runtime": 122,
+      "fields": {
+        "director": "تاد فیلیپس",
+        "cast": "واکین فینیکس، رابرت دنیرو، زازی بیتز، فرانسیس کانروی",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "2019-10-04",
+        "genre": "درام، جنایی، هیجان‌انگیز",
+        "trailer_url": "https://www.youtube.com/watch?v=zAGVQLHvwOY",
+        "description": "آرتور فلک، دلقک و کمدین ناموفق در گاتهام، با فقر، انزوا و مشکلات روانی دست‌وپنجه نرم می‌کند. مجموعه‌ای از برخوردهای تلخ او را به سوی هویتی خشونت‌بار می‌برد.",
+        "age_rating": "16"
+      },
+      "age_source": "https://www.fsk.de/wp-content/uploads/LERNORT-KINO_Filmliste-1.pdf",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 23,
+      "expected_title": "A Beautiful Mind",
+      "source": "https://en.wikipedia.org/wiki/A_Beautiful_Mind_(film)",
+      "runtime": 135,
+      "fields": {
+        "director": "ران هاوارد",
+        "cast": "راسل کرو، جنیفر کانلی، اد هریس، پل بتانی، کریستوفر پلامر",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "2001-12-21",
+        "genre": "درام، زندگی‌نامه‌ای",
+        "description": "جان نش، ریاضی‌دان بااستعداد، مسیر علمی خود را آغاز می‌کند و با آلیشیا آشنا می‌شود. ابتلای او به اسکیزوفرنی، زندگی شخصی و حرفه‌ای‌اش را با چالشی طولانی روبه‌رو می‌کند.",
+        "age_rating": "12"
+      },
+      "age_source": "https://www.fbw-filmbewertung.com/film/a_beautiful_mind_genie_und_wahnsinn",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 24,
+      "expected_title": "Guardians Of The Galaxy",
+      "source": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+      "runtime": 122,
+      "fields": {
+        "director": "جیمز گان",
+        "cast": "کریس پرت، زویی سالدانا، دیو باتیستا، وین دیزل، بردلی کوپر",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "2014-08-01",
+        "genre": "اکشن، ماجراجویی، علمی‌تخیلی",
+        "trailer_url": "https://www.youtube.com/watch?v=d96cjJhvlMA",
+        "description": "پیتر کوییل پس از دزدیدن گویی مرموز تحت تعقیب قرار می‌گیرد. او با گروهی از خلافکاران نامتعارف متحد می‌شود تا مانع دستیابی رونان به قدرتی ویرانگر شوند.",
+        "age_rating": "12"
+      },
+      "age_source": "https://www.spio-fsk.de/asp/filestream.asp?dir=karte&file=1408%5C146273K.pdf",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 25,
+      "expected_title": "Total Recall",
+      "source": "https://en.wikipedia.org/wiki/Total_Recall_(1990_film)",
+      "runtime": 113,
+      "fields": {
+        "director": "پل ورهوفن",
+        "cast": "آرنولد شوارتزنگر، ریچل تیکوتین، شارون استون، مایکل آیرونساید، رانی کاکس",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "1990-06-01",
+        "genre": "اکشن، علمی‌تخیلی، هیجان‌انگیز",
+        "description": "داگلاس کوئید برای تجربه خاطره سفری به مریخ به شرکت ریکال مراجعه می‌کند. اختلال در فرایند، هویت او و مرز میان خاطره ساختگی و واقعیت را زیر سؤال می‌برد.",
+        "age_rating": "16"
+      },
+      "age_source": "https://www.fsk.de/detail/?detailid=639484c0c8a72800161f58c7&stype=single",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 26,
+      "expected_title": "District 9",
+      "source": "https://en.wikipedia.org/wiki/District_9",
+      "runtime": 112,
+      "fields": {
+        "director": "نیل بلومکمپ",
+        "cast": "شارلتو کاپلی، جیسون کوپ، دیوید جیمز، ونسا هیوود",
+        "country": "نیوزیلند، آمریکا، آفریقای جنوبی",
+        "language": "انگلیسی",
+        "release_date": "2009-08-13",
+        "genre": "اکشن، علمی‌تخیلی، هیجان‌انگیز",
+        "description": "بیگانگان فضایی در اردوگاهی جداافتاده در ژوهانسبورگ زندگی می‌کنند. مأمور جابه‌جایی آن‌ها، پس از تماس با ماده‌ای ناشناخته، ناچار می‌شود برای نجات خود از همان بیگانگان کمک بگیرد.",
+        "age_rating": "16"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/District_9",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    },
+    {
+      "id": 27,
+      "expected_title": "Dune",
+      "source": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
+      "runtime": 155,
+      "fields": {
+        "director": "دنی ویلنوو",
+        "cast": "تیموتی شالامی، ربکا فرگوسن، اسکار آیزاک، جاش برولین، زندایا، جیسون موموآ، خاویر باردم",
+        "country": "آمریکا",
+        "language": "انگلیسی",
+        "release_date": "2021-10-22",
+        "genre": "علمی‌تخیلی، ماجراجویی، درام",
+        "trailer_url": "https://www.youtube.com/watch?v=8g18jFHCLXk",
+        "description": "پل آتریدیز همراه خانواده‌اش به آراکیس می‌رود؛ سیاره‌ای بیابانی که منبع ارزشمند اسپایس است. رقابت قدرت‌ها و خیانت سیاسی، او را به سفری سرنوشت‌ساز میان فرمن‌ها می‌کشاند.",
+        "age_rating": "12"
+      },
+      "age_source": "https://de.wikipedia.org/wiki/Dune_(2021)",
+      "age_system": "FSK (Germany); reference classification, not an Iranian certificate"
+    }
+  ],
+  "age_rating_policy": "FSK reference classification. Ratings can differ by country and edition. A Beautiful Mind uses the documented original cinema rating 12; current distributor listings may differ."
+}

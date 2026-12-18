@@ -1,0 +1,55 @@
+.favorites-page { padding-block: 24px 64px; min-height: 65vh; }
+.favorites-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px; border: 1px solid #93768155; border-radius: 26px; background: radial-gradient(ellipse at 95% 0, #BC354F22, transparent 65%), var(--theme-surface); }
+.favorites-heading-copy { display: flex; align-items: center; gap: 22px; }
+.favorites-mark { display: grid; place-items: center; flex-shrink: 0; width: 66px; height: 72px; border: 1px solid #D4778D55; border-radius: 20px; background: linear-gradient(140deg, #9F304B44, #59384055); color: var(--theme-accent); }
+.favorites-mark svg { width: 30px; height: 30px; }
+.favorites-page .favorites-heading h1 { font-size: clamp(24px, 2.7vw, 36px); }
+.favorites-page .favorites-heading .eyebrow { margin-bottom: 4px; font-size: 11px; }
+.favorites-page .favorites-description { margin-top: 8px; color: var(--theme-muted); font-size: 12px; }
+.favorites-heading > a { flex-shrink: 0; min-height: 42px; font-size: 12px; }
+.favorites-feedback:empty { display: none; }
+.favorites-page .favorites-feedback { margin-bottom: 18px; color: var(--theme-accent); font-size: 12px; }
+.favorites-grid { align-items: stretch; }
+.favorites-layout { margin-top:24px; }
+.favorites-layout .favorites-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px 16px; }
+.favorites-layout .favorites-feedback { margin:0; }
+.favorites-layout .favorites-state { margin-block:0; }
+.favorites-layout .favorites-feedback:empty { display:none; }
+.favorites-grid .film-card { height: 100%; border-radius: 22px; }
+.favorites-grid .film-card-art { aspect-ratio: 4 / 3; }
+.favorites-grid .film-card-art .film-poster { height: 100%; object-fit: cover; }
+.favorites-grid .film-card-info { gap: 8px; }
+.favorites-grid .film-card-info h3 { font-size: 17px; overflow-wrap: anywhere; }
+.favorites-grid .film-card-info > p { font-size: 11px; }
+.favorites-grid .film-card-actions { margin-top: auto; padding-top: 18px; display: grid; gap: 10px; }
+.favorites-details { display: flex; justify-content: space-between; align-items: center; min-height: 40px; gap: 12px; padding: 8px 14px; border: 1px solid #C3657C66; border-radius: 12px; background: #A3344D22; font-size: 12px; }
+.favorites-details:hover { background: #A3344D44; }
+.favorites-remove { display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; width: 100%; border: 0; background: transparent; color: var(--theme-muted); font-size: 11px !important; border-radius: 10px; }
+.favorites-remove svg { width: 15px; height: 15px; }
+.favorites-remove:hover:not(:disabled) { color: var(--theme-accent); background: #BC354F14; }
+.favorites-remove:disabled { opacity: .5; cursor: wait; }
+.favorites-state { padding: 28px; margin-block: 18px; border: 1px solid #93768155; background: var(--theme-surface); border-radius: 22px; text-align: center; color: var(--theme-muted); font-size: 13px; }
+.favorites-error { color: #FFB0BA; display: grid; justify-items: center; gap: 16px; }
+.favorites-empty { display: flex; flex-direction: column; align-items: center; gap: 16px; padding-block: 54px; background: radial-gradient(ellipse at 50% 0, #BC354F12, transparent 60%), var(--theme-surface); }
+.favorites-empty-mark { display: grid; place-items: center; width: 74px; height: 74px; border-radius: 24px; background: #59384066; color: var(--theme-accent); }
+.favorites-empty-mark svg { width: 30px; height: 30px; }
+.favorites-page .favorites-empty h2 { font-size: 22px; color: var(--theme-text); }
+.favorites-empty p { max-width: 400px; }
+@media(max-width: 760px) {
+  .favorites-layout .favorites-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .favorites-heading { padding: 24px 20px; align-items: start; flex-direction: column; gap: 20px; }
+  .favorites-heading-copy { gap: 14px; }
+  .favorites-mark { width: 48px; height: 56px; border-radius: 16px; }
+  .favorites-page .favorites-description { font-size: 11px; }
+}
+@media(max-width: 540px) {
+  .favorites-page { padding-top: 12px; }
+  .favorites-heading { border-radius: 20px; padding: 20px 16px; }
+  .favorites-mark { display: none; }
+  .favorites-grid .film-card-info h3 { font-size: 14px; }
+  .favorites-grid .film-card-info { padding: 12px; }
+  .favorites-grid .film-card-actions { padding-top: 12px; }
+  .favorites-details { font-size: 10px; padding-inline: 9px; gap: 4px; }
+  .favorites-empty { padding: 36px 18px; }
+  .favorites-page .favorites-empty h2 { font-size: 19px; }
+}

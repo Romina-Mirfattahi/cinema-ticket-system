@@ -1,0 +1,9 @@
+venv/
+.idea/
+__pycache__/
+*.pyc
+.dev-secret
+*.sqlite3*
+backups/
+my_data_backup.json
+.env

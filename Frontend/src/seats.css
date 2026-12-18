@@ -1,0 +1,38 @@
+.seat-page-header { display:flex; justify-content:space-between; align-items:center; gap:24px; margin:24px 0; flex-wrap:wrap; }
+.seat-page-header h1 { font-size:clamp(28px,4vw,44px); margin:8px 0; }
+.capacity-pill { padding:16px 24px; border:1px solid var(--theme-border); border-radius:24px; background:var(--theme-input); }
+.capacity-pill strong { font-size:30px; color:var(--theme-accent); }
+.seat-booking-layout { display:grid; grid-template-columns:minmax(0,1fr) 330px; gap:24px; align-items:start; margin:28px 0 56px; }
+.seat-map-panel,.seat-purchase-panel,.hall-layout-editor { border:1px solid var(--theme-border); background:var(--theme-surface); border-radius:28px; padding:24px; min-width:0; }
+.seat-purchase-panel { position:sticky; top:20px; display:grid; gap:20px; }
+.seat-purchase-panel h2 { font-size:18px; margin:0; }
+.seat-legend { display:flex; flex-wrap:wrap; gap:12px 20px; font-size:12px; color:var(--theme-muted); }
+.auditorium-scroll { overflow:auto; max-height:75vh; padding:12px 0; margin:20px 0; border-radius:20px; }
+.auditorium-floor { padding:18px 22px; background:radial-gradient(ellipse at top, var(--theme-input),transparent 70%); border-radius:24px; }
+.auditorium-screen { width:80%; min-width:180px; max-width:850px; margin:0 auto 38px; border-top:5px solid var(--theme-accent); border-radius:50% 50% 0 0; padding:16px; text-align:center; color:var(--theme-muted); box-shadow:0 -12px 26px -16px var(--theme-accent); }
+.physical-seats + .auditorium-screen { margin:32px auto 0; }
+.physical-seats { display:grid; gap:8px 6px; justify-content:center; padding:12px 0; }
+.seat-row-label { display:grid; place-items:center; color:var(--theme-muted); font-size:12px; }
+.seat-aisle { border-inline:1px dashed var(--theme-border); opacity:.35; }
+.physical-seat { display:flex; flex-direction:column; align-items:center; justify-content:center; width:46px; height:48px; border:1px solid var(--theme-border); border-bottom:5px solid var(--theme-border); border-radius:13px 13px 8px 8px; color:var(--theme-text); background:var(--theme-input); cursor:pointer; font-size:12px; line-height:1.1; gap:3px; }
+.physical-seat span { font-size:11px; min-height:11px; }
+.physical-seat:focus-visible { outline:3px solid var(--theme-accent); outline-offset:3px; }
+.physical-seat:hover:not(:disabled) { transform:translateY(-2px); }
+.physical-seat.seat-vip { border-color:#DAB97A; color:#EBD3A5; }
+.physical-seat.seat-accessible { border-style:dashed; border-color:#9CCBD0; color:#BCE0E3; }
+.physical-seat.state-held { opacity:.55; background:var(--theme-bg); }
+.physical-seat.state-sold,.physical-seat.state-blocked,.physical-seat.state-closed { opacity:.35; background:var(--theme-bg); }
+.physical-seat.seat-selected { background:var(--theme-accent); color:var(--theme-bg); border-color:var(--theme-accent); opacity:1; }
+.seat-map-footer { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; font-size:12px; }
+.seat-suggest-form,.hall-layout-editor form { display:grid; gap:14px; }
+.seat-suggest-form label,.hall-layout-editor label { display:grid; gap:7px; font-size:13px; }
+.seat-suggest-form input,.seat-suggest-form select,.hall-layout-editor input,.hall-layout-editor select { width:100%; background:var(--theme-input); color:var(--theme-text); border:1px solid var(--theme-border); border-radius:12px; padding:11px; }
+.hall-layout-editor input[type=checkbox] { width:auto; }
+.selected-seats-list { display:grid; gap:12px; }
+.selected-seats-list > div,.seat-total { display:flex; justify-content:space-between; gap:12px; }
+.selected-seats-list small { display:block; color:var(--theme-muted); }
+.seat-total { padding-top:20px; border-top:1px solid var(--theme-border); }
+.seat-total strong { color:var(--theme-accent); }
+.hall-layout-controls { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+@media(max-width:1000px) { .seat-booking-layout { grid-template-columns:minmax(0,1fr); } .seat-purchase-panel { position:static; } }
+@media(max-width:600px) { .seat-map-panel,.seat-purchase-panel,.hall-layout-editor { padding:16px; border-radius:22px; } .hall-layout-controls { grid-template-columns:1fr; } }

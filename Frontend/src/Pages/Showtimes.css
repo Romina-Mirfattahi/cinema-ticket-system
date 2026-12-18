@@ -1,0 +1,19 @@
+.showtime-location-bar { display:flex; flex-wrap:wrap; align-items:end; gap:18px; margin:24px 0; }
+.showtime-current-city { display:flex; align-items:center; gap:10px; min-height:46px; padding:10px 15px; border:1px solid #93768166; border-radius:13px; background:#40383E55; color:var(--theme-text); font-size:12px !important; }
+.showtime-current-city > span:first-child { font-size:22px; color:var(--theme-accent); }
+.showtime-current-city small { margin-inline-start:12px; color:var(--theme-accent); font-size:10px; }
+.showtime-cinema-picker { display:grid; gap:7px; width:min(340px,100%); }
+.showtime-cinema-picker > span { font-size:11px; color:var(--theme-muted); }
+.showtimes-section .showtime-cinema-picker select { min-height:46px; border-radius:13px; font-size:12px; }
+.showtime-dates { padding:18px; border:1px solid #93768144; border-radius:20px; background:radial-gradient(ellipse at 100% 0,#BC354F14,transparent 65%),var(--theme-surface); margin-bottom:24px; }
+.showtime-dates-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:14px; }
+.showtimes-section .showtime-dates-heading h3 { font-size:13px; }
+.showtime-dates-heading > span { color:var(--theme-muted); font-size:10px; }
+.showtime-dates .day-strip { flex-wrap:wrap; overflow:visible; gap:10px; padding:0; }
+.showtime-dates .day-button { min-width:100px; min-height:76px; gap:5px; padding:10px 16px; border-radius:13px; background:#40383E77; border:1px solid #93768155; font-size:11px; }
+.showtime-dates .day-button strong { font-size:15px; }
+.showtime-dates .day-button.selected { background:var(--theme-primary); border-color:#DB758C; box-shadow:0 4px 14px #BC354F22; }
+.catalog-city-picker { display:flex; flex-direction:column; gap:6px; min-width:0; }
+.catalog-city-picker > span { font-size:12px; color:var(--theme-muted); padding-inline:10px; }
+.catalog-city-button { display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:46px; width:100%; padding:10px 14px; border:1px solid #A98A9499; border-radius:18px; background:var(--theme-input); color:var(--theme-text); font-size:12px !important; }
+@media(max-width:540px) { .showtime-location-bar { gap:14px; } .showtime-current-city,.showtime-cinema-picker { width:100%; } .showtime-current-city small { margin-inline-start:auto; } .showtime-dates { padding:14px; } .showtime-dates .day-button { min-width:90px; flex:1 0 90px; max-width:160px; } }

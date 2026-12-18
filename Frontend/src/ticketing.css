@@ -1,0 +1,20 @@
+.digital-ticket { display:flex; align-items:center; flex-wrap:wrap; gap:24px; padding:22px; margin-top:20px; border:1px dashed #C46B8255; border-radius:20px; background:linear-gradient(130deg,#BC354F14,#302D31); }
+.digital-ticket img { background:white; padding:8px; border-radius:12px; }
+.digital-ticket > div { flex:1; min-width:180px; display:grid; gap:12px; }
+.digital-ticket p { color:var(--theme-muted); font-size:12px; line-height:1.9; }
+.digital-ticket code { font-size:11px; overflow-wrap:anywhere; }
+.digital-ticket button { width:fit-content; }
+.checkout-discount { display:grid; gap:12px; padding:18px; border:1px solid var(--theme-border); border-radius:16px; }
+.checkout-discount > div { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+.checkout-discount input { min-width:0; flex:1; background:var(--theme-input); border:1px solid var(--theme-border); padding:10px; border-radius:10px; }
+.admission-page { max-width:760px; margin:40px auto; padding:24px; display:grid; gap:24px; color:var(--theme-text); }
+.admission-panel { background:var(--theme-surface); border:1px solid var(--theme-border); border-radius:22px; padding:24px; display:grid; gap:18px; }
+.admission-panel form { display:grid; gap:14px; }
+.admission-panel input { width:100%; background:var(--theme-input); color:var(--theme-text); border:1px solid var(--theme-border); border-radius:12px; padding:12px; }
+.admission-panel video { width:100%; max-height:320px; border-radius:14px; }
+.admission-result { padding:20px; border:1px solid #AB7485; border-radius:16px; display:grid; gap:12px; }
+.discount-admin-form { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; padding:20px; margin-bottom:20px; }
+.discount-admin-list { display:grid; gap:12px; }
+.discount-admin-item { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:15px; padding:18px; }
+.discount-admin-item p { color:var(--theme-muted); font-size:12px; padding-top:8px; }
+@media(max-width:650px) { .discount-admin-form { grid-template-columns:1fr; } .digital-ticket { justify-content:center; } .admission-page { padding:16px; margin:15px auto; } }

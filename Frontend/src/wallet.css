@@ -1,0 +1,33 @@
+.wallet-balance { display:grid; gap:12px; background:radial-gradient(ellipse at 100% 0,#BC354F33,transparent 70%),var(--theme-surface); }
+.wallet-balance > span { font-size:12px; color:var(--theme-muted); }
+.wallet-balance > strong { font-size:30px; font-weight:700; }
+.wallet-balance p { font-size:11px; color:var(--theme-muted); }
+.wallet-page .account-panel-heading h2 { font-size:18px; }
+.wallet-topup { display:flex; align-items:end; flex-wrap:wrap; gap:16px; }
+.wallet-topup label { display:grid; gap:8px; font-size:12px; color:var(--theme-muted); flex:1; min-width:160px; }
+.wallet-topup input { border-radius:12px !important; }
+.wallet-history { display:grid; }
+.wallet-history article { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; padding:16px 0; border-bottom:1px solid #93768133; }
+.wallet-history article:last-child { border-bottom:0; }
+.wallet-history article > div { display:grid; gap:4px; }
+.wallet-history strong { font-size:13px; }
+.wallet-history time,.wallet-history small { font-size:10px; color:var(--theme-muted); }
+.wallet-history article > span { font-size:14px; font-weight:600; }
+.wallet-credit { color:#D5BBCC; }
+.wallet-debit { color:#FF9CA9; }
+.wallet-empty { font-size:12px; color:var(--theme-muted); text-align:center; padding:20px; }
+.wallet-pagination { display:flex; justify-content:center; align-items:center; gap:18px; margin-top:16px; font-size:12px; }
+.wallet-pagination button { padding:7px 14px; border:1px solid #93768166; border-radius:10px; background:#59384066; }
+.wallet-pagination button:disabled { opacity:.4; }
+.booking-cancellation { margin-top:14px; padding-top:12px; border-top:1px solid #93768133; display:grid; gap:12px; }
+.refund-button { width:fit-content; background:transparent; color:var(--theme-accent); border:0; padding:7px 0; font-size:12px !important; }
+.refund-button:disabled { opacity:.5; cursor:wait; }
+.refund-preview { border:1px solid #BD7C8C55; background:#59384033; border-radius:14px; padding:16px; display:grid; gap:10px; font-size:12px; }
+.refund-preview small,.refund-note { font-size:11px; color:var(--theme-muted); line-height:1.9; }
+.refund-preview > div { display:flex; flex-wrap:wrap; gap:18px; align-items:center; }
+.refund-note { margin-top:12px !important; }
+.wallet-payment-choice { padding:16px; border:1px solid var(--theme-border); border-radius:14px; display:grid; gap:10px; }
+.wallet-payment-choice label { display:flex; align-items:center; gap:8px; font-size:13px; }
+.wallet-payment-choice input { accent-color:var(--theme-accent); }
+.wallet-payment-choice p,.wallet-payment-choice a { font-size:12px; }
+@media(max-width:540px) { .wallet-balance > strong { font-size:25px; } .wallet-topup > button { width:100%; } }

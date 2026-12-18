@@ -1,0 +1,39 @@
+.film-content-section .film-content-heading { margin:18px 0 14px; gap:12px; }
+.film-content-section > .film-content-heading:first-child { margin-top:0; }
+.film-content-section .film-content-heading h2 { font-size:21px; line-height:1.6; }
+.film-content-section .film-content-heading .eyebrow { font-size:10px; margin-bottom:3px; }
+.film-content-section .film-content-heading > .cinema-button { min-height:40px; padding:8px 16px; font-size:11px; }
+.film-content-section .film-info-grid { gap:10px; margin-block:12px 18px; }
+.film-content-section .film-info-grid > div { padding:12px 14px; border-radius:13px; }
+.film-content-section .film-info-grid dt { font-size:11px; }
+.film-content-section .film-info-grid dd { margin-top:4px; font-size:13px; line-height:1.8; }
+.film-content-section .film-content-heading .rating-summary { font-size:11px; }
+.film-content-section .review-editor { background:radial-gradient(ellipse at 100% 0,#BC354F16,transparent 65%),#302D31; border:1px solid #93768155; border-radius:16px; padding:16px; margin-block:12px; font-size:12px; }
+.film-content-section .review-editor form { gap:12px; }
+.film-content-section .review-editor label { gap:6px; font-size:12px; }
+.film-content-section .review-editor select { min-height:40px; padding:8px 12px; border-radius:10px; font-size:12px; }
+.film-content-section .review-editor textarea { height:100px; min-height:90px; padding:10px 12px; border-radius:11px; font-size:13px; line-height:1.8; resize:vertical; }
+.film-content-section .review-editor .muted { font-size:11px; }
+.film-content-section .review-list article { padding:14px 16px; margin-block:10px; border:1px solid #93768133; border-radius:14px; }
+.film-content-section .review-list header { gap:8px 14px; font-size:11px; }
+.film-content-section .review-list .review-text { margin-top:8px; font-size:13px; line-height:1.9; }
+.own-review-heading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; }
+.own-review-heading > div { display:flex; align-items:center; flex-wrap:wrap; gap:12px; }
+.film-content-section .own-review-heading h3 { font-size:13px; font-weight:700; }
+.own-review-status { font-size:10px; color:var(--theme-muted); border:1px solid #93768155; border-radius:8px; padding:4px 10px; background:#40383E66; }
+.own-review-status.review-status-pending { color:#E9C3CE; border-style:dashed; }
+.own-review-status.review-status-published { color:#D0D9D2; background:#70857419; border-color:#91A09544; }
+.own-review-status.review-status-rejected { color:#FFB0BA; border-color:#BD7C8C66; }
+.own-review-rating { display:inline-flex; align-items:center; gap:5px; border:1px solid #BD7C8C55; border-radius:10px; padding:5px 11px; font-size:12px; color:var(--theme-text); background:#59384055; white-space:nowrap; }
+.own-review-rating > span { color:var(--theme-accent); font-size:14px; }
+.film-content-section .own-review > .review-text { margin:12px 0 14px; font-size:13px; line-height:1.9; color:#E4DADC; }
+.own-review-actions { display:flex; align-items:center; flex-wrap:wrap; gap:10px; padding-top:12px; border-top:1px solid #93768133; }
+.own-review-actions .review-action { display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height:40px; padding:8px 13px; border:1px solid #93768166; border-radius:10px; font-size:11px; font-weight:500; transition:background .15s,border-color .15s; }
+.review-action-edit { background:#59384099; color:var(--theme-text); }
+.review-action-edit:hover:not(:disabled) { background:#76445399; border-color:#D48B9C; }
+.own-review-actions .review-action-delete { background:transparent; color:#F2A3B3; border-color:#AF526766; }
+.review-action-delete:hover:not(:disabled) { background:#BC354F22; border-color:#D4778D; }
+.review-action:disabled { opacity:.5; cursor:wait; }
+.film-content-section .review-editor form > button { justify-self:start; min-height:40px; font-size:12px; }
+@media(max-width:540px) { .film-content-section .film-content-heading h2 { font-size:18px; } .film-content-section .film-info-grid > div { padding:10px 12px; } .film-content-section .film-info-grid dd { font-size:12px; } .film-content-section .review-editor { padding:14px; border-radius:14px; } .own-review-heading { align-items:start; } .own-review-heading > div { gap:8px; } .own-review-actions { gap:10px; } .own-review-actions .review-action { flex:1; padding-inline:12px; } }
+@media(prefers-reduced-motion:reduce) { .own-review-actions .review-action { transition:none; } }

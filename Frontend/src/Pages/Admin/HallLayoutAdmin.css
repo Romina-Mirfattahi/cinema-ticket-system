@@ -1,0 +1,88 @@
+.hall-designer { color: var(--text-primary, #F4EEED); }
+.hall-title-line { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.hall-draft-badge, .hall-selection-badge { padding: 5px 10px; border: 1px solid #AE7A8A55; border-radius: 9px; background: #AD52631A; color: #EFADBC; font-size: 11px; white-space: nowrap; }
+.hall-confirmed-badge { background: #83AF921A; border-color: #83AF9255; color: #B9D4C0; }
+.hall-success-message { margin-bottom: 16px !important; padding: 12px 16px; background: #83AF9214; border: 1px solid #83AF9244; border-radius: 12px; color: #C0DBCA; font-size: 13px; }
+.hall-settings-bar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) auto; gap: 18px; align-items: end; padding: 18px 20px; margin-bottom: 20px; }
+.hall-confirm-layout { display: flex; align-items: center; gap: 9px; min-height: 42px; font-size: 12px; color: #D5C8CD; cursor: pointer; }
+.hall-confirm-layout input { accent-color: #BC354F; width: 16px; height: 16px; }
+.hall-editor-workspace { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 20px; align-items: start; }
+.hall-map-panel { min-width: 0; padding: 0; overflow: hidden; }
+.hall-map-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 20px; border-bottom: 1px solid #AB879122; }
+.hall-map-toolbar > div:first-child { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.hall-zoom { display: flex; align-items: center; direction: ltr; border: 1px solid #AB879133; border-radius: 10px; overflow: hidden; flex-shrink: 0; }
+.hall-zoom button { border: 0; background: #FFFFFF04; color: #E5D8DD; min-width: 30px; height: 32px; cursor: pointer; }
+.hall-zoom .hall-zoom-reset { font-size: 11px; min-width: 48px; border-inline: 1px solid #AB879122; }
+.hall-zoom button:hover:not(:disabled) { background: #BC354F33; }
+.hall-zoom button:disabled { opacity: .35; cursor: default; }
+.hall-canvas-viewport { overflow: auto; max-height: 65vh; background: radial-gradient(ellipse at 50% 0, #B74D6410, transparent 65%), #28262B; }
+.hall-canvas-scale { min-width: fit-content; }
+.hall-map-panel .auditorium-scroll { margin: 0; padding: 0; max-height: none; overflow: visible; border-radius: 0; }
+.hall-map-panel .auditorium-floor { min-height: 350px; padding: 28px 24px 40px; border-radius: 0; background: transparent; }
+.hall-map-panel .auditorium-screen { border-top: 3px solid #D7778F; color: #C1AFB7; font-size: 11px; letter-spacing: 2px; margin-bottom: 34px; padding-top: 12px; filter: drop-shadow(0 -3px 7px #C24A6355); }
+.hall-map-panel .physical-seats { gap: 14px 9px; }
+.hall-map-panel .seat-row-label { color: #B9A8B0; font-size: 12px; }
+.hall-map-panel .physical-seat.seat-cinematic { position: relative; width: 46px; height: 48px; padding: 0; border: 0; border-radius: 8px; background: transparent; color: #E9DCE2; isolation: isolate; }
+.hall-map-panel .seat-cinematic > .seat-chair { position: absolute; inset: 0; z-index: -1; }
+.hall-map-panel .seat-cinematic > strong { position: absolute; top: 9px; left: 0; right: 0; font-size: 11px; line-height: 16px; }
+.hall-map-panel .seat-cinematic > span { position: absolute; bottom: 5px; left: 0; right: 0; line-height: 12px; font-size: 9px; }
+.hall-map-panel .seat-cinematic:hover:not(:disabled) { background: #F3C0D00A; transform: translateY(-2px); }
+.hall-map-panel .seat-cinematic:focus-visible { outline: 2px solid #F6B1C1; outline-offset: 3px; }
+.hall-chair-vip, .hall-map-panel .seat-vip { --chair-top: #9B7889; --chair-bottom: #6B4D60; --chair-cushion: #755465; --chair-edge: #E4B8C8; }
+.hall-chair-accessible, .hall-map-panel .seat-accessible { --chair-top: #807480; --chair-bottom: #514651; --chair-cushion: #625366; --chair-edge: #CEBCCF; }
+.hall-chair-selected, .hall-map-panel .seat-cinematic.seat-selected { --chair-top: #D74C69; --chair-bottom: #9E2943; --chair-cushion: #B83652; --chair-edge: #EE93A6; color: #FFF1F4; }
+.hall-chair-blocked, .hall-map-panel .seat-cinematic.state-blocked { opacity: .35; }
+.hall-map-legend { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 22px; padding: 14px 16px; border-top: 1px solid #AB879122; }
+.hall-map-legend > span { display: flex; align-items: center; gap: 6px; color: #C8B9C1; font-size: 11px; }
+.hall-legend-chair { display: inline-block; position: relative; width: 26px; height: 28px; }
+.hall-legend-chair b { position: absolute; top: 6px; left: 0; right: 0; text-align: center; font-size: 9px; color: #F4E2EA; }
+.hall-map-hint { text-align: center; padding: 0 18px 16px; color: #AD9FA7; font-size: 11px; line-height: 1.9; }
+.hall-empty-map { display: grid; justify-items: center; gap: 12px; padding: 18px; color: #C8B9C1; font-size: 12px; }
+.hall-seat-inspector { padding: 18px; position: sticky; top: 0; }
+.hall-seat-inspector .admin-panel-header { padding: 0 0 14px; margin: 0; gap: 8px; }
+.hall-seat-inspector .admin-panel-header h2 { font-size: 15px; }
+.hall-selection-badge { font-size: 10px; }
+.hall-selected-chair { width: 88px; height: 84px; padding: 9px; margin: 12px auto 20px; border-radius: 18px; background: radial-gradient(ellipse, #E5AAC31A, transparent 75%); }
+.hall-seat-form { display: grid; gap: 15px; }
+.hall-seat-coordinates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px; }
+.hall-seat-form .admin-field { min-width: 0; }
+.hall-seat-form .admin-field > span { font-size: 11px; }
+.hall-seat-form .admin-field input, .hall-seat-form .admin-field select { width: 100%; min-width: 0; font-size: 12px; }
+.hall-seat-form .admin-field small { color: #AB9DA5; font-size: 10px; }
+.hall-seat-form > button { justify-content: center; width: 100%; min-height: 40px; font-size: 12px; }
+.hall-sale-switch { display: flex; align-items: center; justify-content: space-between; gap: 12px; position: relative; padding: 3px 0; color: #D5C8CD; font-size: 12px; cursor: pointer; }
+.hall-sale-switch input { position: absolute; inset-inline-end: 0; width: 40px; height: 24px; opacity: 0; cursor: pointer; }
+.hall-switch-track { width: 40px; height: 24px; flex-shrink: 0; border-radius: 14px; background: #544A53; border: 1px solid #8C7783; pointer-events: none; transition: background .2s; }
+.hall-switch-track::after { content: ""; display: block; width: 16px; height: 16px; margin: 3px; border-radius: 50%; background: #D1C0C8; transition: transform .2s; }
+.hall-sale-switch input:checked + .hall-switch-track { background: #B83553; border-color: #D7778F; }
+.hall-sale-switch input:checked + .hall-switch-track::after { transform: translateX(-16px); background: #FFF0F4; }
+.hall-sale-switch input:focus-visible + .hall-switch-track { outline: 2px solid #F6B1C1; outline-offset: 3px; }
+.hall-sale-switch input:disabled + .hall-switch-track { opacity: .5; }
+.hall-inspector-note { margin-top: 18px !important; padding-top: 14px; border-top: 1px solid #AB879122; color: #AC9FA7; font-size: 10px; line-height: 2; }
+.hall-editor-status { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 14px 4px; color: #AC9FA7; font-size: 11px; }
+.hall-editor-status > div { display: flex; flex-wrap: wrap; gap: 18px; }
+.hall-editor-status strong { font-weight: 500; color: #E1C4D0; }
+@media (max-width: 1150px) {
+  .hall-settings-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hall-editor-workspace { grid-template-columns: minmax(0, 1fr) 250px; gap: 14px; }
+  .hall-seat-inspector { padding: 15px; }
+}
+@media (max-width: 900px) {
+  .hall-editor-workspace { grid-template-columns: minmax(0, 1fr); }
+  .hall-seat-inspector { position: static; }
+  .hall-seat-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hall-seat-coordinates { grid-column: 1 / -1; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .hall-selected-chair { margin-block: 8px 14px; }
+}
+@media (max-width: 540px) {
+  .hall-page-heading .admin-heading-actions { width: 100%; flex-wrap: wrap; }
+  .hall-settings-bar { padding: 15px; gap: 14px; }
+  .hall-map-toolbar { align-items: start; padding: 14px; }
+  .hall-map-toolbar > div:first-child { gap: 7px; }
+  .hall-map-toolbar h2 { font-size: 14px; }
+  .hall-seat-form { grid-template-columns: minmax(0, 1fr); }
+  .hall-seat-coordinates { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hall-switch-track, .hall-switch-track::after, .hall-map-panel .seat-cinematic { transition: none; }
+}

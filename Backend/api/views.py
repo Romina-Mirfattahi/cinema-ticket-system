@@ -19,6 +19,7 @@ from rest_framework.throttling import AnonRateThrottle
 from rest_framework_simplejwt.views import TokenObtainPairView
 
 from . import sales
+from .dashboard import tehran_period_start
 from .seat_layout import seat_map, suggest
 from .film_content import film_queryset, favorite_response
 from .models import Booking, Cinema, Hall, Movie, Seat, Showtime, User
@@ -236,6 +237,9 @@ class BookingViewSet(mixins.CreateModelMixin, viewsets.ReadOnlyModelViewSet):
             'seats', 'payments', 'bookingseat_set'
         ).order_by('-created_at', '-id')
         if self.request.user.is_staff and self.request.query_params.get('mine') != '1':
+            if self.action == 'list' and self.request.query_params.get('range') == 'week':
+                now = timezone.now()
+                qs = qs.filter(created_at__gte=tehran_period_start(now, 7), created_at__lt=now)
             return qs
         return qs.filter(user=self.request.user)
 

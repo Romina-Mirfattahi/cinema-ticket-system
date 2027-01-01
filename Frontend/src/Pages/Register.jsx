@@ -3,6 +3,9 @@ import { useNavigate, Link } from 'react-router-dom';
 import { publicApi, errorText } from "../lib/apiClient";
 import BrandLogo from "../BrandLogo";
 
+const inputClass = "w-full min-h-[44px] rounded-xl border border-outline/15 bg-surface/40 px-3 py-2 text-sm text-content placeholder-muted outline-none transition focus:border-outline focus:ring-2 focus:ring-primary/30";
+const labelClass = "mb-1 block text-sm font-medium text-muted";
+
 function Register() {
   const [formData, setFormData] = useState({ username: '', password: '', phone_number: '', email: '' });
   const [showPassword, setShowPassword] = useState(false);
@@ -71,81 +74,82 @@ function Register() {
         </div>
       </div>
 
-      <header className="w-full px-6 py-4 flex items-center justify-between border-b border-outline/10 backdrop-blur-md bg-surface/30">
+      <header className="w-full px-3 py-2 flex items-center justify-between gap-2 border-b border-outline/10 backdrop-blur-md bg-surface/30 sm:px-6">
         <Link to="/" className="flex items-center gap-2">
           <BrandLogo />
         </Link>
         <Link
           to="/"
           style={{ color: "var(--theme-text)" }}
-          className="text-sm px-4 py-2 rounded-full bg-surface-tonal/10 hover:bg-surface-tonal/20 transition"
+          className="text-sm px-2 py-2 rounded-full bg-surface-tonal/10 hover:bg-surface-tonal/20 transition sm:px-4"
         >
           بازگشت به خانه
         </Link>
       </header>
 
-      <main className="flex-1 flex items-center justify-center px-4 py-12">
-        <div className="w-full max-w-md">
-          <div className="theme-panel rounded-3xl shadow-2xl p-8">
-            <div className="text-center mb-8">
-              <div className="mx-auto w-16 h-16 rounded-2xl theme-primary flex items-center justify-center text-3xl mb-4 shadow-lg">
-                🎟️
+      <main className="flex-1 flex items-center justify-center px-4 py-4">
+        <div className="w-full max-w-[360px]">
+          <div className="theme-panel rounded-2xl shadow-2xl p-4 sm:px-6">
+            <div className="text-center mb-4">
+              <div className="mb-2 flex justify-center">
+                <BrandLogo iconOnly />
               </div>
-              <h2 style={{ color: "var(--theme-text)" }} className="text-3xl font-extrabold">
+              <h2 style={{ color: "var(--theme-text)" }} className="text-xl font-extrabold">
                 ساخت حساب جدید
               </h2>
-              <p className="text-muted text-sm mt-2">
+              <p className="text-muted text-sm mt-1">
                 عضو شو و بلیط فیلم محبوبت رو رزرو کن
               </p>
             </div>
 
-            <form onSubmit={handleSubmit} className="space-y-5">
+            <form onSubmit={handleSubmit} className="space-y-2.5 text-start">
               <div>
-                <label style={{ color: 'var(--theme-muted)' }} className="block text-sm font-medium mb-2">
+                <label htmlFor="register-username" className={labelClass}>
                   نام کاربری
                 </label>
                 <input
                   type="text"
+                  id="register-username"
                   name="username"
                   onChange={handleChange}
                   required
                   placeholder="یک نام کاربری انتخاب کنید"
-                  style={{ color: "var(--theme-text)" }}
-                  className="w-full px-4 py-3 rounded-xl bg-surface/40 border border-outline/15 placeholder-muted outline-none focus:border-outline focus:ring-2 focus:ring-primary/30 transition"
+                  className={inputClass}
                 />
               </div>
 
-              <label className="block text-content">ایمیل بازیابی
-                <input name="email" type="email" dir="ltr" required onChange={handleChange}
-                  className="mt-2 w-full rounded-xl border border-outline/15 bg-surface/40 px-4 py-3" />
-              </label>
               <div>
-                <label style={{ color: 'var(--theme-muted)' }} className="block text-sm font-medium mb-2">
+                <label htmlFor="register-email" className={labelClass}>ایمیل بازیابی</label>
+                <input id="register-email" name="email" type="email" dir="ltr" required
+                  onChange={handleChange} className={inputClass} />
+              </div>
+              <div>
+                <label htmlFor="register-phone" className={labelClass}>
                   شماره تلفن
                 </label>
                 <input
                   type="text"
+                  id="register-phone"
                   name="phone_number"
                   onChange={handleChange}
                   placeholder="09xxxxxxxxx"
-                  style={{ color: "var(--theme-text)" }}
-                  className="w-full px-4 py-3 rounded-xl bg-surface/40 border border-outline/15 placeholder-muted outline-none focus:border-outline focus:ring-2 focus:ring-primary/30 transition"
+                  className={inputClass}
                 />
               </div>
 
               <div>
-                <label style={{ color: 'var(--theme-muted)' }} className="block text-sm font-medium mb-2">
+                <label htmlFor="register-password" className={labelClass}>
                   رمز عبور
                 </label>
                 <div className="relative">
                   <input
                     type={showPassword ? 'text' : 'password'}
+                    id="register-password"
                     name="password"
                     onChange={handleChange}
                     required
                     placeholder="••••••••"
-                    style={{ color: "var(--theme-text)" }}
-                    className="w-full px-4 py-3 rounded-xl bg-surface/40 border border-outline/15 placeholder-muted outline-none focus:border-outline focus:ring-2 focus:ring-primary/30 transition pl-12"
+                    className={`${inputClass} pl-10`}
                   />
                   <button
                     type="button"
@@ -160,13 +164,13 @@ function Register() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full py-3 rounded-xl font-bold theme-primary active:scale-[0.98] transition shadow-lg disabled:opacity-60 disabled:cursor-not-allowed"
+                className="w-full min-h-[44px] py-2 rounded-xl text-sm font-bold theme-primary active:scale-[0.98] transition shadow-lg disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 {loading ? 'در حال ثبت‌نام...' : 'ثبت‌نام'}
               </button>
             </form>
 
-            <p className="text-center text-sm text-muted mt-6">
+            <p className="text-center text-sm text-muted mt-3">
               قبلاً حساب ساختی؟{' '}
               <Link to="/login" className="text-muted hover:text-content font-medium">
                 وارد شو

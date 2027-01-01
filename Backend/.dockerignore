@@ -1,0 +1,17 @@
+**
+!Dockerfile
+!requirements.txt
+!manage.py
+!api/
+!api/**
+!assets/
+!assets/**
+!myproject/
+!myproject/**
+!media/
+!media/**
+**/__pycache__
+**/*.pyc
+**/.env*
+**/.dev-secret
+**/*.sqlite3*

@@ -1,0 +1,477 @@
+[
+{
+  "model": "api.movie",
+  "pk": 1,
+  "fields": {
+    "title": "The Matrix",
+    "description": "یک برنامه‌نویس به نام نئو کشف می‌کند که دنیای آشنایش شبیه‌سازی ماشین‌هاست. او همراه مورفیوس و ترینیتی به مقاومت انسان‌ها می‌پیوندد.",
+    "duration": 130,
+    "poster": "movie_posters/کاور-فیلم-ماتریکس-1999.webp",
+    "release_date": "1999-03-31",
+    "genre": "اکشن، علمی‌تخیلی",
+    "director": "لانا واچوفسکی، لیلی واچوفسکی",
+    "cast": "کیانو ریوز، لارنس فیشبرن، کری‌ان ماس، هوگو ویوینگ، جو پانتولیانو",
+    "country": "آمریکا، استرالیا",
+    "language": "انگلیسی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": "https://www.youtube.com/watch?v=vKQi3bBA1y8"
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 2,
+  "fields": {
+    "title": "Oldboy",
+    "description": "اوه دائه‌سو پس از پانزده سال اسارت بی‌دلیل، ناگهان آزاد می‌شود. جست‌وجوی او برای یافتن زندانبانش به معمایی شخصی و انتقام‌جویانه می‌رسد.",
+    "duration": 120,
+    "poster": "movie_posters/کاور-فیلم-اولدبوی-Oldboy.webp",
+    "release_date": "2003-11-21",
+    "genre": "اکشن، معمایی، هیجان‌انگیز",
+    "director": "پارک چان‌ووک",
+    "cast": "چوی مین‌سیک، یو جی‌ته، کانگ هه‌جونگ",
+    "country": "کره جنوبی",
+    "language": "کره‌ای",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 3,
+  "fields": {
+    "title": "Die Hard",
+    "description": "جان مک‌کلین برای دیدار همسرش به لس‌آنجلس می‌رود. وقتی گروهی مسلح مهمانی یک آسمان‌خراش را به گروگان می‌گیرند، او برای نجات گروگان‌ها وارد عمل می‌شود.",
+    "duration": 132,
+    "poster": "movie_posters/کاور-فیلم-Die-Hard-Bruce-Willis.webp",
+    "release_date": "1988-07-15",
+    "genre": "اکشن، هیجان‌انگیز",
+    "director": "جان مک‌تیرنان",
+    "cast": "بروس ویلیس، آلن ریکمن، بانی بدیلیا، الکساندر گودونوف",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 4,
+  "fields": {
+    "title": "Mad Max: Fury Road",
+    "description": "در سرزمینی ویران که آب و سوخت کمیاب‌اند، مکس به فیوریوسا و گروهی از زنان فراری می‌پیوندد. آن‌ها برای رهایی از سلطه ایمورتان جو از بیابان عبور می‌کنند.",
+    "duration": 120,
+    "poster": "movie_posters/کاور-فیلم-Mad-Max-Fury-Road.webp",
+    "release_date": "2015-05-14",
+    "genre": "اکشن، ماجراجویی، علمی‌تخیلی",
+    "director": "جرج میلر",
+    "cast": "تام هاردی، شارلیز ترون، نیکلاس هولت، هیو کیزبرن",
+    "country": "استرالیا، آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": "https://www.youtube.com/watch?v=hEJnMQG9ev8"
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 5,
+  "fields": {
+    "title": "Being John Malkovich",
+    "description": "یک عروسک‌گردان در محل کارش گذرگاهی به ذهن جان مالکوویچ پیدا می‌کند. استفاده تجاری از این کشف، روابط او و اطرافیانش را به شکلی عجیب دگرگون می‌کند.",
+    "duration": 113,
+    "poster": "movie_posters/کاور-فیلم-Being-John-Malkovich-جان-مالکوویچ-بودن.webp",
+    "release_date": "1999-10-29",
+    "genre": "کمدی، درام، فانتزی",
+    "director": "اسپایک جونز",
+    "cast": "جان کیوسک، کامرون دیاز، کاترین کینر، جان مالکوویچ",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "12",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 6,
+  "fields": {
+    "title": "Kill Bill: Vol. 1",
+    "description": "زنی معروف به عروس، پس از زنده ماندن از سوءقصد همکاران سابقش، برای انتقام راهی سفر می‌شود. نخستین بخش مأموریت او به رویارویی با قاتلان در ژاپن می‌انجامد.",
+    "duration": 110,
+    "poster": "movie_posters/کاور-فیلم-Kill-Bill.webp",
+    "release_date": "2003-10-10",
+    "genre": "اکشن، جنایی، هیجان‌انگیز",
+    "director": "کوئنتین تارانتینو",
+    "cast": "اوما تورمن، لوسی لیو، ویویکا ای. فاکس، داریل هانا، دیوید کارادین",
+    "country": "آمریکا",
+    "language": "انگلیسی، ژاپنی",
+    "age_rating": "18",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 7,
+  "fields": {
+    "title": "Terminator 2: Judgement Day",
+    "description": "اسکای‌نت یک ربات پیشرفته را به گذشته می‌فرستد تا جان کانر نوجوان را بکشد. سارا کانر و یک ترمیناتور بازبرنامه‌ریزی‌شده برای محافظت از او تلاش می‌کنند.",
+    "duration": 137,
+    "poster": "movie_posters/کاور-فیلم-ترمیناتور-۲-Terminator-2-Judgement-Day.webp",
+    "release_date": "1991-07-03",
+    "genre": "اکشن، علمی‌تخیلی",
+    "director": "جیمز کامرون",
+    "cast": "آرنولد شوارتزنگر، لیندا همیلتون، رابرت پاتریک، ادوارد فرلانگ",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 8,
+  "fields": {
+    "title": "Skyfall",
+    "description": "پس از حمله به سرویس اطلاعاتی بریتانیا، جیمز باند به مأموریت بازمی‌گردد. او با دشمنی روبه‌رو می‌شود که گذشته‌اش با ام گره خورده است.",
+    "duration": 143,
+    "poster": "movie_posters/عکس-کاور-پوستر-معرفی-فیلم-جیمز-باند-اسکای_فال-Skyfall.webp",
+    "release_date": "2012-10-26",
+    "genre": "اکشن، جاسوسی، هیجان‌انگیز",
+    "director": "سم مندس",
+    "cast": "دنیل کریگ، خاویر باردم، جودی دنچ، رالف فاینس، نائومی هریس",
+    "country": "بریتانیا، آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "12",
+    "screening_status": "unspecified",
+    "trailer_url": "https://www.youtube.com/watch?v=qSdsimsodZs"
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 9,
+  "fields": {
+    "title": "Psycho",
+    "description": "ماریون کرین پس از سرقت پول در متلی دورافتاده توقف می‌کند. آشنایی او با نورمن بیتس، صاحب آرام متل، آغاز زنجیره‌ای از وقایع هولناک است.",
+    "duration": 109,
+    "poster": "movie_posters/کاور-فیلم-Psycho-1960.webp",
+    "release_date": "1960-06-16",
+    "genre": "ترسناک، معمایی، هیجان‌انگیز",
+    "director": "آلفرد هیچکاک",
+    "cast": "آنتونی پرکینز، جنت لی، ورا مایلز، جان گوین، مارتین بالسام",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "12",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 10,
+  "fields": {
+    "title": "The Shining",
+    "description": "جک تورنس همراه خانواده‌اش نگهبانی زمستانی هتل اورلوک را می‌پذیرد. انزوا، نیروهای مرموز هتل و توانایی غیرعادی پسرش، آرامش خانواده را از بین می‌برند.",
+    "duration": 146,
+    "poster": "movie_posters/کاور-فیلم-The-Shining.webp",
+    "release_date": "1980-05-23",
+    "genre": "ترسناک، درام",
+    "director": "استنلی کوبریک",
+    "cast": "جک نیکلسون، شلی دووال، دنی لوید، اسکاتمن کراترز",
+    "country": "بریتانیا، آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 11,
+  "fields": {
+    "title": "The Exorcist",
+    "description": "رفتار و وضعیت جسمی دختر نوجوانی به شکلی نگران‌کننده تغییر می‌کند. مادرش، پس از بی‌نتیجه ماندن درمان‌ها، از دو کشیش برای کمک به او یاری می‌گیرد.",
+    "duration": 122,
+    "poster": "movie_posters/کاور-فیلم-جن-گیر-The-Exorcist-1973.webp",
+    "release_date": "1973-12-26",
+    "genre": "ترسناک، فراطبیعی",
+    "director": "ویلیام فریدکین",
+    "cast": "الن برستین، لیندا بلر، مکس فون سیدو، جیسون میلر",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 12,
+  "fields": {
+    "title": "Rosemary’s Baby",
+    "description": "رزماری و همسرش به آپارتمانی در منهتن نقل مکان می‌کنند. پس از باردار شدن، رزماری به همسایه‌های صمیمی و نیت آن‌ها درباره فرزندش مشکوک می‌شود.",
+    "duration": 137,
+    "poster": "movie_posters/کاور-فیلم-Rosemarys-Baby-برای-بهترین-فیلم-های-ترسناک-جهان.webp",
+    "release_date": "1968-06-12",
+    "genre": "ترسناک، درام، معمایی",
+    "director": "رومن پولانسکی",
+    "cast": "میا فارو، جان کاساوتیس، روث گوردون، سیدنی بلکمر",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 13,
+  "fields": {
+    "title": "John Wick: Chapter 2",
+    "description": "یک پیمان قدیمی جان ویک را دوباره به دنیای آدم‌کش‌ها بازمی‌گرداند. مأموریتی در رم او را در برابر شبکه‌ای از قاتلان حرفه‌ای قرار می‌دهد.",
+    "duration": 122,
+    "poster": "movie_posters/کاور-فیلم-John-Wick-Chapter-2.webp",
+    "release_date": "2017-02-10",
+    "genre": "اکشن، جنایی، هیجان‌انگیز",
+    "director": "چاد استاهلسکی",
+    "cast": "کیانو ریوز، ریکاردو اسکامارچو، کامن، لارنس فیشبرن، ایان مک‌شین",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "18",
+    "screening_status": "unspecified",
+    "trailer_url": "https://www.youtube.com/watch?v=ChpLV9AMqm4"
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 16,
+  "fields": {
+    "title": "Oppenheimer",
+    "description": "زندگی جی. رابرت اوپنهایمر، از فعالیت علمی تا رهبری پروژه منهتن و ساخت بمب اتم، روایت می‌شود. فیلم همچنین پیامدهای سیاسی و اخلاقی کار او را دنبال می‌کند.",
+    "duration": 186,
+    "poster": "movie_posters/Oppenheimer-min.webp",
+    "release_date": "2023-07-21",
+    "genre": "درام، تاریخی، زندگی‌نامه‌ای",
+    "director": "کریستوفر نولان",
+    "cast": "کیلین مورفی، امیلی بلانت، مت دیمون، رابرت داونی جونیور، فلورنس پیو",
+    "country": "آمریکا، بریتانیا",
+    "language": "انگلیسی",
+    "age_rating": "12",
+    "screening_status": "unspecified",
+    "trailer_url": "https://www.youtube.com/watch?v=bK6ldnjE3Y0"
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 17,
+  "fields": {
+    "title": "Operation Fortune :Ruse de guerre",
+    "description": "اورسن فورچون و تیمش باید یک فناوری سرقت‌شده را پیش از فروش به خریداران خطرناک بازیابی کنند. آن‌ها برای نزدیک شدن به دلال اسلحه از یک ستاره سینما کمک می‌گیرند.",
+    "duration": 114,
+    "poster": "movie_posters/movie-min.webp",
+    "release_date": "2023-03-03",
+    "genre": "اکشن، کمدی، جاسوسی",
+    "director": "گای ریچی",
+    "cast": "جیسون استاتهام، آبری پلازا، جاش هارتنت، کری الویس، هیو گرانت",
+    "country": "آمریکا، بریتانیا",
+    "language": "انگلیسی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": "https://www.youtube.com/watch?v=WdZ-BWWQcWQ"
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 18,
+  "fields": {
+    "title": "Borat",
+    "description": "بورات، خبرنگاری خیالی از قزاقستان، برای ساخت مستندی درباره فرهنگ آمریکا سفر می‌کند. برخوردهای نامتعارف او با مردم، پیش‌داوری‌ها و تناقض‌های اجتماعی را به طنز می‌کشد.",
+    "duration": 84,
+    "poster": "movie_posters/2020-10-borat-village-66cc7d0a2b5676090d01e894.webp",
+    "release_date": "2006-11-02",
+    "genre": "کمدی، مستندنما",
+    "director": "لری چارلز",
+    "cast": "ساشا بارون کوهن، کن داویتیان",
+    "country": "آمریکا، بریتانیا",
+    "language": "انگلیسی",
+    "age_rating": "12",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 19,
+  "fields": {
+    "title": "The Mask",
+    "description": "استنلی ایپکیس، کارمند خجالتی بانک، ماسکی جادویی پیدا می‌کند. ماسک او را به شخصیتی سبزرنگ با توانایی‌های کارتونی تبدیل می‌کند و پایش را به ماجرایی جنایی می‌کشاند.",
+    "duration": 101,
+    "poster": "movie_posters/2022-6-the-mask-66cc7d0e2b5676090d027900.webp",
+    "release_date": "1994-07-29",
+    "genre": "کمدی، فانتزی، اکشن",
+    "director": "چاک راسل",
+    "cast": "جیم کری، کامرون دیاز، پیتر گرین، پیتر ریگرت",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "12",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 20,
+  "fields": {
+    "title": "Good Morning, Vietnam",
+    "description": "آدرین کرونائر در سال ۱۹۶۵ مجری رادیوی نیروهای آمریکایی در سایگون می‌شود. شوخی‌ها و موسیقی انتخابی او سربازان را جذب می‌کند، اما فرماندهانش را به خشم می‌آورد.",
+    "duration": 121,
+    "poster": "movie_posters/2023-7-good-norning-vietnam-66cc7d102b5676090d02be5c.jpg",
+    "release_date": "1987-12-23",
+    "genre": "کمدی، درام، جنگی",
+    "director": "بری لوینسون",
+    "cast": "رابین ویلیامز، فارست ویتاکر، برونو کیربی، جی. تی. والش",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "12",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 21,
+  "fields": {
+    "title": "The Revenant",
+    "description": "هیو گلس، راهنمای شکارچیان، پس از حمله خرس به‌شدت زخمی و رها می‌شود. او برای زنده ماندن در طبیعت سخت و رسیدن به مردی که به او خیانت کرده می‌جنگد.",
+    "duration": 156,
+    "poster": "movie_posters/ji3ecJphATlVgWNY0B0RVXZizdf_400.jpeg",
+    "release_date": "2015-12-25",
+    "genre": "درام، ماجراجویی، وسترن",
+    "director": "الخاندرو گونسالس اینیاریتو",
+    "cast": "لئوناردو دی‌کاپریو، تام هاردی، دامنل گلیسون، ویل پولتر",
+    "country": "آمریکا",
+    "language": "انگلیسی، آریکارا، پاونی، فرانسوی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": "https://www.youtube.com/watch?v=LoebZZ8K5N0"
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 22,
+  "fields": {
+    "title": "Joker‎",
+    "description": "آرتور فلک، دلقک و کمدین ناموفق در گاتهام، با فقر، انزوا و مشکلات روانی دست‌وپنجه نرم می‌کند. مجموعه‌ای از برخوردهای تلخ او را به سوی هویتی خشونت‌بار می‌برد.",
+    "duration": 132,
+    "poster": "movie_posters/udDclJoHjfjb8Ekgsd4FDteOkCU_400.jpeg",
+    "release_date": "2019-10-04",
+    "genre": "درام، جنایی، هیجان‌انگیز",
+    "director": "تاد فیلیپس",
+    "cast": "واکین فینیکس، رابرت دنیرو، زازی بیتز، فرانسیس کانروی",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": "https://www.youtube.com/watch?v=zAGVQLHvwOY"
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 23,
+  "fields": {
+    "title": "A Beautiful Mind",
+    "description": "جان نش، ریاضی‌دان بااستعداد، مسیر علمی خود را آغاز می‌کند و با آلیشیا آشنا می‌شود. ابتلای او به اسکیزوفرنی، زندگی شخصی و حرفه‌ای‌اش را با چالشی طولانی روبه‌رو می‌کند.",
+    "duration": 135,
+    "poster": "movie_posters/F0PmQJH7hUSj7CqJQoheYAHJ4Kdb35vb7mO9Alrl_400.jpeg",
+    "release_date": "2001-12-21",
+    "genre": "درام، زندگی‌نامه‌ای",
+    "director": "ران هاوارد",
+    "cast": "راسل کرو، جنیفر کانلی، اد هریس، پل بتانی، کریستوفر پلامر",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "12",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 24,
+  "fields": {
+    "title": "Guardians Of The Galaxy",
+    "description": "پیتر کوییل پس از دزدیدن گویی مرموز تحت تعقیب قرار می‌گیرد. او با گروهی از خلافکاران نامتعارف متحد می‌شود تا مانع دستیابی رونان به قدرتی ویرانگر شوند.",
+    "duration": 122,
+    "poster": "movie_posters/2022-10-yondu-guardians-of-the-galaxy-66cc7d0f2b5676090d0290f3.webp",
+    "release_date": "2014-08-01",
+    "genre": "اکشن، ماجراجویی، علمی‌تخیلی",
+    "director": "جیمز گان",
+    "cast": "کریس پرت، زویی سالدانا، دیو باتیستا، وین دیزل، بردلی کوپر",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "12",
+    "screening_status": "unspecified",
+    "trailer_url": "https://www.youtube.com/watch?v=d96cjJhvlMA"
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 25,
+  "fields": {
+    "title": "Total Recall",
+    "description": "داگلاس کوئید برای تجربه خاطره سفری به مریخ به شرکت ریکال مراجعه می‌کند. اختلال در فرایند، هویت او و مرز میان خاطره ساختگی و واقعیت را زیر سؤال می‌برد.",
+    "duration": 113,
+    "poster": "movie_posters/2022-11-total-recall-movie-66cc7d0f2b5676090d029312.webp",
+    "release_date": "1990-06-01",
+    "genre": "اکشن، علمی‌تخیلی، هیجان‌انگیز",
+    "director": "پل ورهوفن",
+    "cast": "آرنولد شوارتزنگر، ریچل تیکوتین، شارون استون، مایکل آیرونساید، رانی کاکس",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 26,
+  "fields": {
+    "title": "District 9",
+    "description": "بیگانگان فضایی در اردوگاهی جداافتاده در ژوهانسبورگ زندگی می‌کنند. مأمور جابه‌جایی آن‌ها، پس از تماس با ماده‌ای ناشناخته، ناچار می‌شود برای نجات خود از همان بیگانگان کمک بگیرد.",
+    "duration": 112,
+    "poster": "movie_posters/2021-7-district-nine-66cc7d0c2b5676090d022ff3.webp",
+    "release_date": "2009-08-13",
+    "genre": "اکشن، علمی‌تخیلی، هیجان‌انگیز",
+    "director": "نیل بلومکمپ",
+    "cast": "شارلتو کاپلی، جیسون کوپ، دیوید جیمز، ونسا هیوود",
+    "country": "نیوزیلند، آمریکا، آفریقای جنوبی",
+    "language": "انگلیسی",
+    "age_rating": "16",
+    "screening_status": "unspecified",
+    "trailer_url": ""
+  }
+},
+{
+  "model": "api.movie",
+  "pk": 27,
+  "fields": {
+    "title": "Dune",
+    "description": "پل آتریدیز همراه خانواده‌اش به آراکیس می‌رود؛ سیاره‌ای بیابانی که منبع ارزشمند اسپایس است. رقابت قدرت‌ها و خیانت سیاسی، او را به سفری سرنوشت‌ساز میان فرمن‌ها می‌کشاند.",
+    "duration": 155,
+    "poster": "movie_posters/2021-8-zendaya-chani-dune-movie-seat-rock-66cc7d0c2b5676090d02366b.webp",
+    "release_date": "2021-10-22",
+    "genre": "علمی‌تخیلی، ماجراجویی، درام",
+    "director": "دنی ویلنوو",
+    "cast": "تیموتی شالامی، ربکا فرگوسن، اسکار آیزاک، جاش برولین، زندایا، جیسون موموآ، خاویر باردم",
+    "country": "آمریکا",
+    "language": "انگلیسی",
+    "age_rating": "12",
+    "screening_status": "unspecified",
+    "trailer_url": "https://www.youtube.com/watch?v=8g18jFHCLXk"
+  }
+}
+]

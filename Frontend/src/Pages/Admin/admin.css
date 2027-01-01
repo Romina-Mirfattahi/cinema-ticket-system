@@ -75,6 +75,10 @@
 .admin-panel-header p { color:var(--theme-muted); font-size:10px; margin-top:2px; }
 .admin-panel-header > a { color:var(--theme-muted); font-size:10px; white-space:nowrap; }
 .admin-chart-row,.admin-bottom-row { display:grid; grid-template-columns:minmax(270px,1fr) minmax(0,1.9fr); gap:20px; margin-bottom:20px; }
+.admin-sales-transactions { margin-bottom:20px; }
+.admin-sales-totals { display:flex; flex-wrap:wrap; gap:12px 28px; margin:0 0 16px; }
+.admin-sales-totals dt { color:var(--theme-muted); font-size:11px; }
+.admin-sales-totals dd { margin:4px 0 0; font-size:14px; font-weight:700; }
 .admin-sales-panel,.admin-reservations { grid-column:2; grid-row:1; }
 .admin-chart-row > section:last-child,.admin-today-panel { grid-column:1; grid-row:1; }
 .admin-chart-tabs { display:flex; gap:4px; padding:3px; border-radius:9px; background:#40383E66; }

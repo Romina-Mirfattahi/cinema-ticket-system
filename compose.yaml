@@ -1,0 +1,30 @@
+services:
+  backend:
+    build: ./Backend
+    environment:
+      CINEMA_DB: /var/lib/ticketino/data/db.sqlite3
+      DJANGO_ADMIN_PATH: django-admin/
+      DJANGO_DEBUG: "1"
+      DJANGO_DEV_SECRET_FILE: /var/lib/ticketino/data/.dev-secret
+      FRONTEND_URL: "http://localhost:${TICKETINO_PORT:-8080}"
+    volumes:
+      - database:/var/lib/ticketino
+      - media:/app/media
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/django-admin/login/', timeout=3).close()"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  frontend:
+    build: ./Frontend
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${TICKETINO_PORT:-8080}:80"
+
+volumes:
+  database:
+  media:

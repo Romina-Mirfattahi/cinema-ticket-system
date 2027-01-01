@@ -29,7 +29,7 @@ SECRET_KEY = os.getenv('DJANGO_SECRET_KEY')
 if not SECRET_KEY:
     if not DEBUG:
         raise ImproperlyConfigured('Set DJANGO_SECRET_KEY for deployment')
-    key_path = BASE_DIR / '.dev-secret'
+    key_path = Path(os.getenv('DJANGO_DEV_SECRET_FILE', BASE_DIR / '.dev-secret'))
     if not key_path.exists():
         try:
             with key_path.open('x') as key_file:
@@ -39,6 +39,7 @@ if not SECRET_KEY:
     SECRET_KEY = key_path.read_text().strip()
 
 ALLOWED_HOSTS = os.getenv('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1,[::1]').split(',')
+DJANGO_ADMIN_PATH = os.getenv('DJANGO_ADMIN_PATH', 'admin/')
 SECURE_SSL_REDIRECT = SESSION_COOKIE_SECURE = CSRF_COOKIE_SECURE = not DEBUG
 SECURE_HSTS_SECONDS = 0 if DEBUG else 31536000
 BOOKING_HOLD_MINUTES = 4

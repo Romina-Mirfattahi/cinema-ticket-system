@@ -28,6 +28,7 @@ export default function AdminDashboard() {
         <section className="admin-panel admin-sales-panel"><header className="admin-panel-header"><div><h2>روند فروش</h2><p>پرداخت موفق منهای وجه استردادشده · تومان</p></div><div className="admin-chart-tabs">{["week", "month"].map(value => <button key={value} aria-pressed={range === value} onClick={() => setRange(value)}>{value === "week" ? "هفتگی" : "ماهانه"}</button>)}</div></header><RevenueChart trend={data.trend} /></section>
         <section className="admin-panel"><header className="admin-panel-header"><div><h2>وضعیت رزروها</h2><p>{ranges[range]}</p></div></header><BookingDonut statuses={data.statuses} /></section>
       </div>
+      <SalesTransactions key={range} data={data} />
       <div className="admin-bottom-row">
         <section className="admin-panel admin-reservations"><header className="admin-panel-header"><div><h2>آخرین رزروها</h2><p>آخرین ثبت‌ها از همه سوابق</p></div><Link to="/admin/bookings">مشاهده همه ←</Link></header><div className="admin-table-scroll"><table className="admin-recent-table"><thead><tr><th>فیلم</th><th>مشتری</th><th>شماره رزرو</th><th>زمان سانس</th><th>مبلغ</th><th>وضعیت</th></tr></thead><tbody>{data.recent_bookings.map(booking => <tr key={booking.id}><td><div className="admin-film-cell">{booking.poster ? <img src={booking.poster} alt="" width="32" height="42" loading="lazy" onError={event => { event.currentTarget.style.visibility = "hidden"; }} /> : <span className="admin-poster-fallback"><AdminIcon name="film" /></span>}<strong>{booking.movie}</strong></div></td><td>{booking.customer}</td><td><span dir="ltr">#{booking.id}</span></td><td>{displayTime(booking.start_time)}</td><td className="admin-money">{number(booking.amount)} <small>تومان</small></td><td><span className={`admin-status admin-status-${booking.status}`}>{labels[booking.status] || booking.status}</span></td></tr>)}</tbody></table></div>{!data.recent_bookings.length && <p className="admin-empty">هنوز رزروی ثبت نشده است.</p>}</section>
         <section className="admin-panel admin-today-panel"><header className="admin-panel-header"><h2>برنامه امروز</h2><Link to="/admin/showtimes">همه سانس‌ها ←</Link></header>
@@ -43,6 +44,52 @@ export default function AdminDashboard() {
 
 function Metric({ label, value, unit, icon, note }) {
   return <article className="admin-metric"><div className="admin-metric-top"><span>{label}</span><AdminIcon name={icon} size={25} /></div><strong>{value}{unit && <small>{unit}</small>}</strong><p>{note}</p></article>;
+}
+
+function SalesTransactions({ data }) {
+  const [page, setPage] = useState(1);
+  const pageSize = 10;
+  const totalPages = Math.max(1, Math.ceil(data.transactions.length / pageSize));
+  const currentPage = Math.min(page, totalPages);
+  const rows = data.transactions.slice((currentPage - 1) * pageSize, currentPage * pageSize);
+
+  return <section className="admin-panel admin-sales-transactions">
+    <header className="admin-panel-header">
+      <div>
+        <h2>ریز پرداخت‌ها و استردادها</h2>
+        <p>{ranges[data.range]} · زمان تراکنش به وقت تهران</p>
+      </div>
+    </header>
+    <dl className="admin-sales-totals">
+      <div><dt>جمع پرداخت‌های موفق</dt><dd>{number(data.paid)} تومان</dd></div>
+      <div><dt>جمع استردادها</dt><dd>{number(data.refunded)} تومان</dd></div>
+      <div><dt>درآمد خالص فروش</dt><dd>{number(data.revenue)} تومان</dd></div>
+    </dl>
+    {rows.length ? <>
+      <div className="admin-table-scroll">
+        <table className="admin-booking-table">
+          <thead><tr>{["نوع تراکنش", "شماره رزرو", "فیلم", "زمان تراکنش", "اثر بر درآمد"].map(title =>
+            <th key={title} scope="col">{title}</th>
+          )}</tr></thead>
+          <tbody>{rows.map(row => <tr key={`${row.kind}-${row.id}`}>
+            <td>{row.kind === "refund" ? "استرداد" : "پرداخت موفق"}</td>
+            <td><span className="admin-booking-id" dir="ltr">#{row.booking_id}</span></td>
+            <td>{row.movie}</td>
+            <td><time dateTime={row.created_at}>{displayTime(row.created_at)}</time></td>
+            <td className="admin-money"><strong dir="ltr">{Number(row.amount) > 0 ? "+" : ""}{number(row.amount)}</strong> <small>تومان</small></td>
+          </tr>)}</tbody>
+        </table>
+      </div>
+      {totalPages > 1 && <nav className="admin-pagination" aria-label="صفحه‌بندی تراکنش‌های فروش">
+        <span>{number(data.transactions.length)} تراکنش</span>
+        <div>
+          <button disabled={currentPage === 1} onClick={() => setPage(currentPage - 1)}>قبلی</button>
+          <span>{number(currentPage)} از {number(totalPages)}</span>
+          <button disabled={currentPage === totalPages} onClick={() => setPage(currentPage + 1)}>بعدی</button>
+        </div>
+      </nav>}
+    </> : <p className="admin-empty">در این بازه پرداخت موفق یا استردادی ثبت نشده است.</p>}
+  </section>;
 }
 
 function RevenueChart({ trend }) {

@@ -1,10 +1,10 @@
 """Read-only administrator overview, with Tehran calendar boundaries."""
+from collections import defaultdict
 from datetime import datetime, time, timedelta
 from decimal import Decimal
 from zoneinfo import ZoneInfo
 
 from django.db.models import Case, CharField, Count, F, Q, Sum, Value, When
-from django.db.models.functions import TruncDate
 from django.utils import timezone
 from rest_framework import serializers
 from rest_framework.permissions import IsAdminUser
@@ -15,29 +15,54 @@ from .models import Booking, BookingSeat, Cinema, Movie, Payment, Review, Showti
 from .sales import current_status, occupied
 
 
+def tehran_period_start(now, days):
+    zone = ZoneInfo('Asia/Tehran')
+    return datetime.combine(now.astimezone(zone).date() - timedelta(days=days - 1), time.min, tzinfo=zone)
+
+
+def transaction_rows(queryset, kind):
+    return queryset.annotate(kind=Value(kind), movie=F('booking__showtime__movie__title')).values(
+        'id', 'booking_id', 'kind', 'movie', 'amount', 'created_at',
+    )
+
+
 class DashboardView(APIView):
     permission_classes = [IsAdminUser]
 
     def get(self, request):
         period = serializers.ChoiceField(choices=['week', 'month', 'year']).run_validation(request.query_params.get('range', 'week'))
         days = {'week': 7, 'month': 30, 'year': 365}[period]
-        zone = ZoneInfo('Asia/Tehran')
         now = timezone.now()
-        today = now.astimezone(zone).date()
-        midnight = datetime.combine(today, time.min, tzinfo=zone)
-        start = midnight - timedelta(days=days - 1)
+        start = tehran_period_start(now, days)
+        zone = start.tzinfo
+        midnight = start + timedelta(days=days - 1)
         payments = Payment.objects.filter(status='Success', created_at__gte=start, created_at__lt=now)
-        revenue = payments.aggregate(total=Sum('amount'))['total'] or Decimal('0.00')
         refunds = Refund.objects.filter(created_at__gte=start, created_at__lt=now)
-        refunded = refunds.aggregate(total=Sum('amount'))['total'] or Decimal('0.00')
-        revenue -= refunded
+        rows = transaction_rows(payments, 'payment').union(
+            transaction_rows(refunds, 'refund'), all=True
+        ).order_by('-created_at', 'kind', '-id')
+        totals = {'payment': Decimal('0.00'), 'refund': Decimal('0.00')}
+        daily = defaultdict(Decimal)
+        transactions = []
+        for row in rows:
+            amount = row['amount']
+            kind = row['kind']
+            totals[kind] += amount
+            day = row['created_at'].astimezone(zone).date()
+            signed_amount = -amount if kind == 'refund' else amount
+            daily[day] += signed_amount
+            transactions.append({**row, 'amount': str(signed_amount)})
+        paid = totals['payment']
+        refunded = totals['refund']
+        revenue = paid - refunded
         previous = Payment.objects.filter(status='Success', created_at__gte=start - timedelta(days=days), created_at__lt=now - timedelta(days=days)).aggregate(total=Sum('amount'))['total'] or Decimal('0.00')
         previous -= Refund.objects.filter(created_at__gte=start - timedelta(days=days), created_at__lt=now - timedelta(days=days)).aggregate(total=Sum('amount'))['total'] or Decimal('0.00')
         growth = round((revenue - previous) * 100 / abs(previous), 1) if previous else None
-        daily = {row['day']: row['total'] for row in payments.annotate(day=TruncDate('created_at', tzinfo=zone)).values('day').annotate(total=Sum('amount'))}
-        for row in refunds.annotate(day=TruncDate('created_at', tzinfo=zone)).values('day').annotate(total=Sum('amount')):
-            daily[row['day']] = daily.get(row['day'], Decimal('0.00')) - row['total']
-        trend = [{'date': (start.date() + timedelta(days=i)).isoformat(), 'amount': str(daily.get(start.date() + timedelta(days=i), Decimal('0.00')))} for i in range(days)]
+        trend = []
+        for i in range(days):
+            day = start.date() + timedelta(days=i)
+            amount = format(daily[day].normalize(), 'f') if day in daily else '0.00'
+            trend.append({'date': day.isoformat(), 'amount': amount})
         bookings = Booking.objects.filter(created_at__gte=start, created_at__lt=now)
         expired = Q(status='pending') & (Q(expires_at__isnull=True) | Q(expires_at__lte=now) | Q(showtime__start_time__lte=now))
         states = bookings.annotate(effective=Case(When(expired, then=Value('expired')), default=F('status'), output_field=CharField())).values('effective').annotate(count=Count('id'))
@@ -61,7 +86,8 @@ class DashboardView(APIView):
             upcoming.append({'id': show.id, 'movie': show.movie.title, 'hall': show.hall.name,
                              'start_time': show.start_time.isoformat(), 'capacity': total, 'occupied': total - available})
         return Response({'range': period, 'from': start.isoformat(), 'server_time': now.isoformat(),
-                         'revenue': str(revenue), 'refunded': str(refunded), 'previous_revenue': str(previous), 'revenue_growth': growth,
+                         'revenue': str(revenue), 'paid': str(paid), 'refunded': str(refunded), 'transactions': transactions,
+                         'previous_revenue': str(previous), 'revenue_growth': growth,
                          'statuses': statuses, 'trend': trend, 'today_shows': today_shows.count(),
                          'occupancy': round(sold * 100 / capacity, 1) if capacity else None,
                          'recent_bookings': recent, 'upcoming_today': upcoming,
